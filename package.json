@@ -1,0 +1,19 @@
+{
+  "name": "truss-lab",
+  "version": "1.0.0",
+  "description": "2D truss analysis in the browser: direct stiffness method, member forces, reactions and deflections",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vite": "^5.4.21",
+    "vitest": "^2.1.9"
+  },
+  "private": true,
+  "type": "module"
+}

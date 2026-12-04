@@ -1,5 +1,7 @@
 # Truss Lab
 
+**Live app:** [truss-lab.vercel.app](https://truss-lab.vercel.app)
+
 **Draw a 2D truss in the browser and see every member force, support reaction and deflection.** Place joints, connect them with members, set supports and loads, and the solver updates as you drag. Tension is drawn in cyan, compression in coral, and line weight shows how hard each member works.
 
 ## The problem
